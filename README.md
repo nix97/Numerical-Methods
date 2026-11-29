@@ -8,6 +8,7 @@
 ![Systems of Eq.](https://img.shields.io/badge/Method-Linear%20Systems-purple)
 ![Lazarus](https://img.shields.io/badge/Built%20with-Lazarus-blue?logo=pascal)
 ![GitHub release downloads](https://img.shields.io/github/downloads/nix97/Numerical-Methods/latest/total)
+![Python](https://img.shields.io/badge/Built%20with-PyCharm-green?logo=python)
 
 # Numerical Methods
 
