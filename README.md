@@ -95,14 +95,14 @@ MENU :<br>
 10. ODEs<br>
 11. PDEs<br>
 Each menu got submenu.<br>
-Download on: <br>
+Download at: <br>
 https://github.com/nix97/Numerical-Methods/releases/download/numerical/Nix.NumericVer3.2.apk.<br><br>
 
 ## 7. File Nix Numeric.rar
 ### This is an app windows for solving math problem using numerical methods.
 <br>
 The menu just like app android above.<br>
-Download on:<br>
+Download at:<br>
 https://github.com/nix97/Numerical-Methods/releases/download/numerical2/Nix.Numeric.rar.<br><br>
 
 ## 8. Double Integral Python
@@ -123,7 +123,9 @@ Packages:
 - matplotlib (graph).
 - numpy(standard usage like matrix operation etc).
 - pymep(py math expression parser, to input math equation).
-- If need others just add package.<br>
+- If need others just add package.<br><br>
 
+Download at:<br>
+https://github.com/nix97/Numerical-Methods/releases/download/DoubleIntegral_ver_1.0/DoubleIntegral.python.rar
 
 
