@@ -103,4 +103,13 @@ The menu just like app android above.<br>
 Download on:<br>
 https://github.com/nix97/Numerical-Methods/releases/download/numerical2/Nix.Numeric.rar.<br><br>
 
+## 5. Double Integral Python
+### Using Simpson's 1/3 rule: ###
+<br>
+&nbsp&nbsp&nbsp To find double integral of function Z=f(x,y) and Integral<br>
+
+## $Vol=\int_{y1}^{y2}\int_{x1}^{x2}f(x,y) dxdy\$ <br>
+Build in PyCharm 2022-Python 3.11<br><br>
+
+
 
