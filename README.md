@@ -108,20 +108,20 @@ https://github.com/nix97/Numerical-Methods/releases/download/numerical2/Nix.Nume
 <br>
 &nbsp&nbsp&nbsp To find double integral of function Z=f(x,y) and Integral<br>
 
-## $Vol=\int_{y1}^{y2}\int_{x1}^{x2} \f(x,y) \dx \dy\$ <br>
+## $Vol=\int_{y1}^{y2}\int_{x1}^{x2} \ f(x,y)\ dx \ dy$ <br>
 Build in PyCharm 2022-Python 3.11<br><br>
 Uses:
--PyCharm or equivalent as IDE (my project use PyCharm 2022.3.1 CE, Python
+- PyCharm or equivalent as IDE (my project use PyCharm 2022.3.1 CE, Python
 3.11).
 - Qt Designer (use ver. 5.11.1) as form designer(make .ui).
 - PyQt6 as converter(.ui to .py).
 - Pyinstaller (make .exe).
 
-Package:
--matplotlib (graph).
--numpy(standard usage like matrix operation etc).
--pymep(py math expression parser, to input math equation).
--If need others just add package.<br>
+Packages:
+- matplotlib (graph).
+- numpy(standard usage like matrix operation etc).
+- pymep(py math expression parser, to input math equation).
+- If need others just add package.<br>
 
 
 
