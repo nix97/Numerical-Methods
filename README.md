@@ -125,7 +125,7 @@ Packages:
 - pymep(py math expression parser, to input math equation).
 - If need others just add package.<br><br>
 
-Download at:<br>
+Download with *.exe at:<br>
 https://github.com/nix97/Numerical-Methods/releases/download/DoubleIntegral_ver_1.0/DoubleIntegral.python.rar
 
 
